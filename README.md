@@ -1,16 +1,13 @@
-## Hi there 👋
+# HellNRock — HEX//DISONANCIA
 
-<!--
-**hellnrock/hellnrock** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher. Bug bounty, parser differentials, validated-vs-executed analysis.
 
-Here are some ideas to get you started:
+Founder of HellNRock and HEX//DISONANCIA, a public research platform.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research
+
+- **NASA F Prime — WasmSequencer path restriction gap** (Dec 2026)
+  Found that `SEQ_BASE_DIR=""` (the default) applies no path restriction in
+  `Svc/WasmSequencer`, reproduced it in a local lab deployment with a
+  negative control, and reported it upstream:
+  [nasa/fprime#6710](https://github.com/nasa/fprime/issues/6710)
