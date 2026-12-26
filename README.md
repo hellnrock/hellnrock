@@ -1,6 +1,6 @@
 # HellNRock — HEX//DISONANCIA
 
-Security researcher. Bug bounty, parser differentials, validated-vs-executed analysis.
+Security researcher. Bug bounty, JavaScript reverse engineering, parser differentials, validated-vs-executed analysis — with Cooper assistance.
 
 Founder of HellNRock and HEX//DISONANCIA, a public research platform.
 
