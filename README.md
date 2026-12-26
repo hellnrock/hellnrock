@@ -2,7 +2,7 @@
 
 Security researcher focused on bug bounty, JavaScript reverse engineering, parser differentials, and validated-vs-executed analysis, assisted by Cooper.
 
-Founder of HellNRock and HEX//DISONANCIA, a public security research platform.
+Founder of HellNRock and [HEX//DISONANCIA](https://hexdisonancia.hellnrock.com/), a public security research platform.
 
 ## Projects
 - [ADA](https://hex-d-ada.666-hellrock.workers.dev/) — Authorization Differential Analysis: A/B trace analyzer that checks whether what was validated is what gets executed
