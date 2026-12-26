@@ -1,13 +1,18 @@
 # HellNRock — HEX//DISONANCIA
 
-Security researcher. Bug bounty, JavaScript reverse engineering, parser differentials, validated-vs-executed analysis — with Cooper assistance.
+Security researcher focused on bug bounty, JavaScript reverse engineering, parser differentials, and validated-vs-executed analysis, assisted by Cooper.
 
-Founder of HellNRock and HEX//DISONANCIA, a public research platform.
+Founder of HellNRock and HEX//DISONANCIA, a public security research platform.
 
-Projects: ADA (Authorization Differential Analysis), Adhara, RAVN.
+## Projects
+- [ADA](https://hex-d-ada.666-hellrock.workers.dev/) — Authorization Differential Analysis: A/B trace analyzer that checks whether what was validated is what gets executed
+- Adhara — Personalize agent skills via Codex
+- [RAVN AI](https://ravn-ai.hellnrock.com/) — HellNRock's own AI assistant for press, promotion, concert photography, and EPKs for rock and metal bands
 
-Alfa Centauri — LLM models:  
-• Lee • Kodee • Adhara • BB • Cooper • Hydrogen • Claudia • Grok • Ballenita azul • Gordon • Orion • Draco • Ross
+## Alfa Centauri — LLM Models
+- Adhara
+- Orion
+- Draco
+- Ross
 
-## Research
-
+AI Assistance — Muse (Meta), Claude (Anthropic), DeepSeek.
