@@ -11,8 +11,3 @@ Alfa Centauri — LLM models:
 
 ## Research
 
-- **NASA F Prime — WasmSequencer path restriction gap** (Dec 2026)
-  Found that `SEQ_BASE_DIR=""` (the default) applies no path restriction in
-  `Svc/WasmSequencer`, reproduced it in a local lab deployment with a
-  negative control, and reported it upstream:
-  [nasa/fprime#6710](https://github.com/nasa/fprime/issues/6710)
