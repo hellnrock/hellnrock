@@ -4,6 +4,10 @@ Security researcher. Bug bounty, JavaScript reverse engineering, parser differen
 
 Founder of HellNRock and HEX//DISONANCIA, a public research platform.
 
+Projects: ADA (Authorization Differential Analysis), Adhara, RAVN.
+
+Alfa Centauri: Lee, Kodee, Adhara, BB, Cooper, Hydrogen, Claudia, Grok, Ballenita azul, Kimi, Gordon, Orion, Draco, Ross.
+
 ## Research
 
 - **NASA F Prime — WasmSequencer path restriction gap** (Dec 2026)
