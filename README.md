@@ -10,11 +10,11 @@ Founder of HellNRock and HEX//DISONANCIA, a public security research platform.
 - [RAVN AI](https://ravn-ai.hellnrock.com/) — HellNRock's own AI assistant for press, promotion, concert photography, and EPKs for rock and metal bands
 
 ## Alfa Centauri — LLM Models
-• Orion — ChatGPT Dot, intelligence and coordination
-• Adhara — Codex agent
-• Draco — ChatGPT Work agent
-• Cooper (Muse) — specialized assistant
-• Lee — Cloudflare infrastructure agent
-• Ross — my local machine and validation lab (Ollama, Kali, PowerShell), active
+- Orion — ChatGPT Dot, intelligence and coordination
+- Adhara — Codex agent
+- Draco — ChatGPT Work agent
+- Cooper (Muse) — specialized assistant
+- Lee — Cloudflare infrastructure agent
+- Ross — my local machine and validation lab (Ollama, Kali, PowerShell), active
 
 AI Assistance — Muse (Meta), Claude (Anthropic), DeepSeek.
